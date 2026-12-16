@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Siteme Hoşgeldiniz</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1e1e24; /* Koyu modern arka plan */
+            color: #ffffff;
+            text-align: center;
+        }
+
+        /* Üst Menü (Navbar) */
+        nav {
+            background-color: #e10600; /* F1 Kırmızısı */
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #1e1e24;
+        }
+
+        /* Ana Başlık */
+        header {
+            padding: 40px 20px 20px;
+        }
+
+        /* Kart Düzeni */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: #2b2b36;
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h2 {
+            color: #ff4d4d;
+            margin-top: 0;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #e10600;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #b30500;
+        }
+
+        /* Alt Bilgi (Footer) */
+        footer {
+            background-color: #141418;
+            padding: 15px;
+            margin-top: 40px;
+            font-size: 14px;
+            color: #aaaaaa;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Eklenen Üst Menü -->
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="ogretmen.html">Öğretmen Sayfası</a>
+        <a href="kutuphane.html">Kütüphane Sayfası</a>
+        <a href="sportif.html">Sportif Etkinlikler</a>
+    </nav>
+
+    <header>
+        <h1>Web Siteme Hoşgeldiniz..</h1>
+        <p>Formula 1 ve okul etkinlikleri sayfama göz atın.</p>
+    </header>
+
+    <!-- Yan Yana Kartlar -->
+    <div class="container">
+        <div class="card">
+            <h2>F1 - Öğretmen</h2>
+            <img src="f1_resim.jpg" alt="F1 Görseli">
+            <a href="ogretmen.html" class="btn">Öğretmen Sayfası</a>
+        </div>
+
+        <div class="card">
+            <h2>F1 - Kütüphane</h2>
+            <img src="f1_resim.jpg" alt="F1 Görseli">
+            <a href="kutuphane.html" class="btn">Kütüphane Sayfası</a>
+        </div>
+
+        <div class="card">
+            <h2>F1 - Spor</h2>
+            <img src="f1_resim.jpg" alt="F1 Görseli">
+            <a href="sportif.html" class="btn">Sportif Etkinlikler</a>
+        </div>
+    </div>
+
+    <!-- Eklenen Alt Bilgi -->
+    <footer>
+        &copy; 2026 Kişisel Web Sitem - Tüm Hakları Saklıdır.
+    </footer>
+
+</body>
